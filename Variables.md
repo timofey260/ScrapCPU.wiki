@@ -18,3 +18,10 @@ you can copy from register to register
 Make constant is very easy
 
 `CONS VAR 9` where VAR is name of constant and 9 is constant value
+
+```
+CONS VAR 9
+ADDI VAR INP REG0
+``` adds to reg0 var(9) + input
+
+**constants are not variables! the compiler does not store constants as separate variables, but replaces their call with the value of the constant**
