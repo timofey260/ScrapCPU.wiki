@@ -14,6 +14,8 @@ you can copy from register to register
 
 `COPY OUT REG1` copies from input to reg1, because input and output the same thing
 
+***
+
 # constants
 Make constant is very easy
 
@@ -22,6 +24,7 @@ Make constant is very easy
 ```
 CONS VAR 9
 ADDI VAR INP REG0
-``` adds to reg0 var(9) + input
+```
+adds to reg0 var(9) + input
 
 **constants are not variables! the compiler does not store constants as separate variables, but replaces their call with the value of the constant**
