@@ -18,14 +18,22 @@ ADDI REG0 25 REG1
 this programm on input number from 0-16 show symbol from 0 - E
 
 connect output to 7-segment dispay:
-1. nothing
-2. a
-4. b
-8. c
-16. d
+
+1 nothing
+
+2 a
+
+4 b
+
+8 c
+
+16 d
+
 32. e
-64. f
-128. g
+
+64 f
+
+128 g
 
 ```
 MARK FRS
