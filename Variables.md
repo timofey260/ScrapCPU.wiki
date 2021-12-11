@@ -14,6 +14,12 @@ you can copy from register to register
 
 `COPY OUT REG1` copies from input to reg1, because input and output the same thing
 
+Also you can copy values as bytes
+
+`COPY b1 REG1` copies 00000001 to reg1
+`COPY b101 REG1` copies 00000101 to reg1
+`COPY b11 REG1` copies 00000011 to reg1
+
 ***
 
 # constants
