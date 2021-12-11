@@ -29,7 +29,7 @@ connect output to 7-segment dispay:
 
 16 d
 
-32. e
+32 e
 
 64 f
 
