@@ -7,4 +7,4 @@
 6. [Commands](https://github.com/timofey260/ScrapCPU/wiki/commands)
 
 **The modpack**
-1. Coming soon
+1. [Commands](https://github.com/timofey260/ScrapCPU/wiki/TM-Commands)
