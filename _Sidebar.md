@@ -3,6 +3,7 @@
 2. [Math](https://github.com/timofey260/ScrapCPU/wiki/Math)
 3. [IF](https://github.com/timofey260/ScrapCPU/wiki/IF-statement)
 4. [Demos](https://github.com/timofey260/ScrapCPU/wiki/Demos)
+5. [Characteristics](https://github.com/timofey260/ScrapCPU/wiki/Characteristics)
 
 **The modpack**
 1. Coming soon
