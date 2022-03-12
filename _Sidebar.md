@@ -7,5 +7,6 @@
 6. [Commands](https://github.com/timofey260/ScrapCPU/wiki/commands)
 
 [**The Modpack**](https://github.com/timofey260/ScrapCPU/wiki/TM-1)
-1. [Characteristics](https://github.com/timofey260/ScrapCPU/wiki/TM-Characteristics)
-2. [Commands](https://github.com/timofey260/ScrapCPU/wiki/TM-Commands)
+1. [Demos](https://github.com/timofey260/ScrapCPU/wiki/TM-Demos)
+2. [Characteristics](https://github.com/timofey260/ScrapCPU/wiki/TM-Characteristics)
+3. [Commands](https://github.com/timofey260/ScrapCPU/wiki/TM-Commands)
