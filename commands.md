@@ -15,7 +15,7 @@ preffix **_** used for optional value
 ***
 # Commands
 
-## Math
+## [Math](https://github.com/timofey260/ScrapCPU/wiki/Math)
 
 `COPY r/v/c arg1 r arg2` - copies from arg1 to arg2
 
@@ -33,7 +33,7 @@ preffix **_** used for optional value
 
 ***
 
-## instructions
+## [instructions](https://github.com/timofey260/ScrapCPU/wiki/IF-statement)
 
 `MARK m arg1 _v arg2` - saves mark arg1 to `marks`. if arg2 defined then mark adress set to arg2
 
