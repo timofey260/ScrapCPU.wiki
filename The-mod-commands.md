@@ -53,8 +53,8 @@ preffix **_** used for optional value
 
 `WAIT` - waits for user input
 
-`SLEP` - sleep time in seconds
+`SLEP r/v` - sleep time in seconds
 
-`PUSH` - add number to stack
+`PUSH r/v` - add number to stack
 
-`POPI` - pop number from stack to result
+`POPI r` - pop number from stack to result
