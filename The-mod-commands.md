@@ -1,5 +1,5 @@
 # Values meaning
-**r** - register
+**r** - register/input
 
 **v** - value
 
