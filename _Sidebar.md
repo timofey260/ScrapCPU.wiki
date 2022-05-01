@@ -12,4 +12,5 @@
 3. [Commands](https://github.com/timofey260/ScrapCPU/wiki/TM-Commands)
 
 [**The Mod**](https://github.com/timofey260/ScrapCPU/wiki/The-mod)
-1. [Commands](https://github.com/timofey260/ScrapCPU/wiki/The-mod-commands)
+1. [Demos](https://github.com/timofey260/ScrapCPU/wiki/The-mod-examples)
+2. [Commands](https://github.com/timofey260/ScrapCPU/wiki/The-mod-commands)
