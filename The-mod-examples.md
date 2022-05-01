@@ -12,6 +12,9 @@ can toggle values using button on inp1
 reg1 is toggles between 0 and PISTONUP value
 
 reg2 is toggles between 0 and 1
+
+[video usage](https://www.youtube.com/watch?v=YKzOVqFdccA)
+
 ```json
 "1": [
 		"CONS PISTONUP 10"
