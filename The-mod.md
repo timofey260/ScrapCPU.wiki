@@ -8,7 +8,7 @@ rewriting some scripts to lua be very hard, but fast
 
 instruction has 10 bits of opcode and 3 number for other values
 
-5544321111
+opcode - 5544321111
 
 5 - inp toggle(if inp is on, then use arg1 or arg2 as input value)
 
@@ -19,6 +19,10 @@ instruction has 10 bits of opcode and 3 number for other values
 2 - other commands(if 2 is on, then 1 works as other commands[0 = wait for input, 1 = sleep reg1, 2 = push, 3 = popi])
 
 1 change mode(if 3 is off, then use self as modes[add, sub, mul, div, exp, and, or, xor, not])
+
+arg1 and arg2 - numbers, what used as args
+
+and ended value going to result
 
 
 # new compiller features
@@ -39,6 +43,6 @@ also you can use PUSH and POPI commands
 ```json
 "PUSH INP1", // push input to stack
 "PUSH REG2", // push reg2 to stack
-"POP REG2", // get reg2 from stack to reg2
+"POPI REG2", // get reg2 from stack to reg2
 "POPI REG1", // get input from stack to reg1
 ```
