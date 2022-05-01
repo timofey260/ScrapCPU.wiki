@@ -8,7 +8,9 @@ TimCPU mod directory has scriptfile.json file, what stores all your scripts
 ### toggle value
 
 can toggle values using button on inp1
+
 reg1 is toggles between 0 and PISTONUP value
+
 reg2 is toggles between 0 and 1
 ```json
 "1": [
