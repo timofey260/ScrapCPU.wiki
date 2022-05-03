@@ -61,6 +61,8 @@ preffix **_** used for optional value
 
 `GETI r/v/c arg1 r arg2` - get number from stack and store it to arg2
 
+`COMM` - comment, does nothing
+
 ## Number instructions
 
 `SLEN r/v/c arg1 r arg2` - return length of arg1 to arg2
