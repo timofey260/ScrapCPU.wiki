@@ -77,9 +77,9 @@ Example: `CUTS 123456 4 OUT` return 3456 to out
 
 `CUTE r/v/c arg1 r/v/c arg2 r arg3` - cut number arg1 by arg2 from end to arg3
 
-Example: `CUTS 120 2 OUT` return 12 to out
+Example: `CUTE 120 2 OUT` return 12 to out
 
-Example: `CUTS 123456 4 OUT` return 1234 to out
+Example: `CUTE 123456 4 OUT` return 1234 to out
 
 `ADDS r/v/c arg1 r/v/c arg2 r arg3` - combine numbers arg1 and arg2 to arg3
 
