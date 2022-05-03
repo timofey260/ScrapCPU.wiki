@@ -55,6 +55,40 @@ preffix **_** used for optional value
 
 `SLEP r/v arg1` - sleep arg1 time in seconds
 
-`PUSH r/v arg1` - add arg1 number to stack
+`PUSH r/v/c arg1` - add arg1 number to stack
 
-`POPI arg1` - pop number from stack to arg1
+`POPI r arg1` - pop number from stack to arg1
+
+`GETI r/v/c arg1 r arg2` - get number from stack and store it to arg2
+
+## Number instructions
+
+`SLEN r/v/c arg1 r arg2` - return length of arg1 to arg2
+
+Example: `SLEN 200 OUT` return 3 to out
+
+Example: `SLEN 223210 OUT` return 6 to out
+
+`CUTS r/v/c arg1 r/v/c arg2 r arg3` - cut number arg1 by arg2 from start to arg3
+
+Example: `CUTS 120 2 OUT` return 20 to out
+
+Example: `CUTS 123456 4 OUT` return 3456 to out
+
+`CUTE r/v/c arg1 r/v/c arg2 r arg3` - cut number arg1 by arg2 from end to arg3
+
+Example: `CUTS 120 2 OUT` return 12 to out
+
+Example: `CUTS 123456 4 OUT` return 1234 to out
+
+`ADDS r/v/c arg1 r/v/c arg2 r arg3` - combine numbers arg1 and arg2 to arg3
+
+Example: `ADDS 2323 45 OUT` return 232345 to out
+
+Example: `ADDS 231 232 OUT` return 231232 to out
+
+`SRVS r/v/c arg1 r arg2` - reverse number arg1 to arg2
+
+Example: `SRVS 00001 OUT` return 10000 to out
+
+Example: `SRVS 12345 OUT` return 54321 to out
