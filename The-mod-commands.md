@@ -27,6 +27,8 @@ preffix **_** used for optional value
 
 `DIVI r/v/c arg1 r/v/c arg2 r arg3` - divide arg1 by arg2 then copies it to arg3
 
+`DVRI r/v/c arg1 r/v/c arg2 r arg3` - division remainder of arg1 and arg2 to arg3
+
 `EXPI r/v/c arg1 r/v/c arg2 r arg3` - exponentiation arg1 and arg2 then copies it to arg3
 
 `ANDI r/v/c arg1 r/v/c arg2 r arg3` - arg1 byte and arg2 and copies it to arg3
@@ -44,6 +46,10 @@ preffix **_** used for optional value
 `MARK m arg1 _v arg2` - saves mark arg1 to `marks`. if arg2 defined then mark adress set to arg2
 
 `JUMP m arg1` - jump to mark arg1 in `marks`
+
+`CALL m arg1` - jump to mark arg1 in `marks` + save counter value, what can be restored using `RETI`
+
+`RETI` - restore counter value
 
 `TEST r/v/c arg1 b arg2 r/v/c arg3 m arg4` - if arg1 arg2(=, !=, >, >=, <, <=) arg3 then jump to mark arg4
 
