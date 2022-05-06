@@ -61,13 +61,19 @@ preffix **_** used for optional value
 
 `SLEP r/v arg1` - sleep arg1 time in seconds
 
+`COMM` - comment, does nothing
+
+### stack
+
 `PUSH r/v/c arg1` - add arg1 number to stack
 
 `POPI r arg1` - pop number from stack to arg1
 
-`GETI r/v/c arg1 r arg2` - get number from stack and store it to arg2
+`POPL r arg1` - pop number from end of stack to arg1
 
-`COMM` - comment, does nothing
+`STLN r arg1` - return length of stack to arg1
+
+`GETI r/v/c arg1 r arg2` - get number from stack and store it to arg2
 
 ## Number instructions
 
@@ -100,3 +106,9 @@ Example: `ADDS 231 232 OUT` return 231232 to out
 Example: `SRVS 00001 OUT` return 10000 to out
 
 Example: `SRVS 12345 OUT` return 54321 to out
+
+`RAND r/v/c arg1 r arg2` - get random number from 1 to arg1 and store it to arg2
+
+Example: `RAND 200 OUT` return 1-200 to out
+
+Example: `RAND 13 OUT` return 1-13 to out
