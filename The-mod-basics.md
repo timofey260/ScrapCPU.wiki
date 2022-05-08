@@ -90,3 +90,23 @@ COMM GET 7 TO REG3 AND DELETE IT FROM STACK
 POPI 3 REG3
 COMM NOW STACK IS [11, 2, 15]
 ```
+
+but how to get last element from stack?
+
+`STLN` returns stack length
+
+that's how:
+```
+PUSH 11
+PUSH 2
+PUSH 7
+PUSH 15
+PUSH 4
+PUSH 9
+
+COMM SAVE STACK LENGTH TO REG3
+STLN REG3
+
+COMM GET LAST VALUE TO REG1
+GETI REG3 REG1
+```
