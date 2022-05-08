@@ -78,10 +78,10 @@ stack is very powerful thing
 
 example:
 ```
-PUSH 11
-PUSH 2
-PUSH 7
-PUSH 15
+PUSH 1 11
+PUSH 1 2
+PUSH 1 7
+PUSH 1 15
 
 COMM GET 7 TO REG2
 GETI 3 REG2
@@ -97,12 +97,12 @@ but how to get last element from stack?
 
 that's how:
 ```
-PUSH 11
-PUSH 2
-PUSH 7
-PUSH 15
-PUSH 4
-PUSH 9
+PUSH 1 11
+PUSH 1 2
+PUSH 1 7
+PUSH 1 15
+PUSH 1 4
+PUSH 1 9
 
 COMM SAVE STACK LENGTH TO REG3
 STLN REG3
