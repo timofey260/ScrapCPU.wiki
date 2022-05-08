@@ -64,7 +64,7 @@ preffix **_** used for optional value
 
 ### stack
 
-`PUSH r/v/c arg1` - add arg1 number to stack
+`PUSH r/v/c arg1 r/v/c arg2` - insert arg2 number to stack at index arg1
 
 `POPI r/v/c arg1 r arg2` - pop number from stack with index arg1 to arg2
 
