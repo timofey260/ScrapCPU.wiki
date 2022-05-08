@@ -66,6 +66,18 @@ MARK CYCLE
     COMM REG1 IS COUNTS FROM 1 TO 10 AND GOES HERE
 ```
 
+you can use +num instead of mark to set counter to self + num
+
+```
+COPY 0 REG1
+MARK CYCLE
+    ADDI REG1 1 REG1
+    TEST REG1 <= 10 +1
+    COPY 1 REG1
+    JUMP CYCLE
+    COMM REG1 IS COUNTS FROM 1 TO 10 AND RESETS TO 1
+```
+
 ## work with stack
 
 stack is very powerful thing
