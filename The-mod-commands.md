@@ -3,14 +3,13 @@
 
 **v** - value
 
-**m** - mark
+**m** - mark or counter plus value
 
 **b** - math operation
 
 **c** - constant
 
 preffix **_** used for optional value
-
 
 ***
 # Commands
@@ -67,9 +66,7 @@ preffix **_** used for optional value
 
 `PUSH r/v/c arg1` - add arg1 number to stack
 
-`POPI r arg1` - pop number from stack to arg1
-
-`POPL r arg1` - pop number from end of stack to arg1
+`POPI r/v/c arg1 r arg2` - pop number from stack with index arg1 to arg2
 
 `STLN r arg1` - return length of stack to arg1
 
