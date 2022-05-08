@@ -1,0 +1,92 @@
+## values and registers
+
+you can copy values from one register to another
+
+`COPY` command is copies value to register
+
+`COPY 9 REG9` - now reg9 is 9
+
+`COPY 7 REG5` - now reg5 is 7
+
+[all math commands](https://github.com/timofey260/ScrapCPU/wiki/The-mod-commands#math)
+
+another example:
+
+```
+COMM NOW REG20 IS 5 TOO
+
+COPY 5 REG5
+COPY REG5 REG20
+```
+
+## marks and jumps
+
+you can jump and call some marks in your code
+
+`MARK` command is used to announce compiler about mark
+
+`JUMP` command is used to jump to mark
+
+like this:
+```
+JUMP COPY5
+...SOME USEFUL CODE...
+MARK COPY5
+    COPY 5 REG5
+```
+***
+
+`CALL` command is used to jump to mark and save counter position, what can be restored using `RETI`
+
+`RETI` command is restores counter value
+
+also you can call function like this:
+
+```
+CALL COPY5
+...SOME USEFUL CODE...
+MARK COPY5
+    COPY 5 REG5
+
+    COMM USE RETI TO RETURN BACK TO CALL
+    RETI
+```
+
+`TEST` command is compare to numbers and jump to mark if condition is true
+
+[all available conditions](https://github.com/timofey260/ScrapCPU/wiki/IF-statement#if)
+
+so we can make cycle what counts from 1 to 10:
+
+```
+COPY 0 REG1
+MARK CYCLE
+    ADDI REG1 1 REG1
+    TEST REG1 <= 10 CYCLE
+    COMM REG1 IS COUNTS FROM 1 TO 10 AND GOES HERE
+```
+
+## work with stack
+
+stack is very powerful thing
+
+`PUSH` saves value to stack
+
+`POPI` get value from stack to register and delete it
+
+`GETI` get value from stack to register
+
+example:
+```
+PUSH 11
+PUSH 2
+PUSH 7
+PUSH 15
+
+COMM GET 7 TO REG2
+GETI 3 REG2
+
+COMM GET 7 TO REG3 AND DELETE IT FROM STACK
+POPI 3 REG3
+COMM NOW STACK IS [11, 2, 15]
+```
