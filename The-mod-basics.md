@@ -66,13 +66,16 @@ MARK CYCLE
     COMM REG1 IS COUNTS FROM 1 TO 10 AND GOES HERE
 ```
 
-you can use +num instead of mark to set counter to self + num
+you can use +num instead of mark to set counter to self + num + 1
+
+compiler ignores and don't count as line: `MARK`,`CONS`,`BIND`, `COMM`
 
 ```
 COPY 0 REG1
 MARK CYCLE
     ADDI REG1 1 REG1
     TEST REG1 <= 10 +1
+    COMM SKIP THIS LINE
     COPY 1 REG1
     JUMP CYCLE
     COMM REG1 IS COUNTS FROM 1 TO 10 AND RESETS TO 1
