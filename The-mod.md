@@ -43,6 +43,6 @@ also you can use PUSH and POPI commands
 ```json
 "PUSH INP1", // push input to stack
 "PUSH REG2", // push reg2 to stack
-"POPI REG2", // get reg2 from stack to reg2
-"POPI REG1", // get input from stack to reg1
+"POPI 2 REG2", // get reg2 from stack to reg2
+"POPI 1 REG1", // get input from stack to reg1
 ```
