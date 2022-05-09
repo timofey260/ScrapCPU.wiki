@@ -2,6 +2,16 @@
 
 you can copy values from one register to another
 
+all available registers are: REG1 - inf, INP1 - INP584000 and OUT
+
+
+`REG` - register. you can set and get values from it
+
+`INP` - input, connected to TimCPU. you can get values from it
+
+`OUT` - output. you can set values to it
+
+
 `COPY` command is copies value to register
 
 `COPY 9 REG9` - now reg9 is 9
