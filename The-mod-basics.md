@@ -4,6 +4,8 @@ you can copy values from one register to another
 
 all available registers are: REG1 - inf, INP1 - INP584000 and OUT
 
+***
+### registers
 
 `REG` - register. you can set and get values from it
 
@@ -11,6 +13,7 @@ all available registers are: REG1 - inf, INP1 - INP584000 and OUT
 
 `OUT` - output. you can set values to it
 
+***
 
 `COPY` command is copies value to register
 
