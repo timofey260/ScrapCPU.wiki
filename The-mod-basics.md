@@ -21,6 +21,8 @@ COPY REG5 REG20
 
 ## marks and jumps
 
+### jump
+
 you can jump and call some marks in your code
 
 `MARK` command is used to announce compiler about mark
@@ -35,6 +37,8 @@ MARK COPY5
     COPY 5 REG5
 ```
 ***
+
+### call
 
 `CALL` command is used to jump to mark and save counter position, what can be restored using `RETI`
 
@@ -51,6 +55,8 @@ MARK COPY5
     COMM USE RETI TO RETURN BACK TO CALL
     RETI
 ```
+
+### test
 
 `TEST` command is compare to numbers and jump to mark if condition is true
 
@@ -85,6 +91,8 @@ MARK CYCLE
 
 stack is very powerful thing
 
+### push, popi and geti
+
 `PUSH` saves value to stack
 
 `POPI` get value from stack to register and delete it
@@ -108,6 +116,8 @@ COMM NOW STACK IS [11, 2, 15]
 
 but how to get last element from stack?
 
+### stln
+
 `STLN` returns stack length
 
 that's how:
@@ -124,4 +134,37 @@ STLN REG3
 
 COMM GET LAST VALUE TO REG1
 GETI REG3 REG1
+```
+
+## constatns and binds
+
+### constants
+you can use constants to save number and use it without rewriting many lines of code
+
+`CONS` command saves value to constants array. can be used as value
+
+example:
+```
+COMM SET SOME_VALUE TO 10
+CONS SOME_VALUE 10
+
+COMM COPY 10 TO REG3
+COPY SOME_VALUE REG3
+```
+
+### binds
+
+also, you can bind commands using it
+
+binds can store values, registers, inputs, constants and output
+
+`BIND` command binds value
+
+example:
+```
+COMM NOW SOME_REG IS REG1
+BIND SOME_REG REG1
+
+COMM COPY 10 TO REG1
+COPY 10 SOME_REG
 ```
