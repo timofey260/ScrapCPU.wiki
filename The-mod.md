@@ -1,5 +1,11 @@
 coming soon...
 
+# some videos
+
+[making elevator](https://www.youtube.com/watch?v=YKzOVqFdccA)
+
+[mini calculator](https://www.youtube.com/watch?v=YKzOVqFdccA)
+
 # rewriting compiller and machine to lua
 
 rewriting some scripts to lua be very hard, but fast
