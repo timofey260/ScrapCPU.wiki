@@ -47,8 +47,8 @@ like this:
 also you can use PUSH and POPI commands
 
 ```json
-"PUSH INP1", // push input to stack
-"PUSH REG2", // push reg2 to stack
+"PUSH 1 INP1", // push input to stack
+"PUSH 1 REG2", // push reg2 to stack
 "POPI 2 REG2", // get reg2 from stack to reg2
 "POPI 1 REG1", // get input from stack to reg1
 ```
