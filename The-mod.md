@@ -4,7 +4,7 @@ coming soon...
 
 [making elevator](https://www.youtube.com/watch?v=YKzOVqFdccA)
 
-[mini calculator](https://www.youtube.com/watch?v=YKzOVqFdccA)
+[mini calculator](https://www.youtube.com/watch?v=DEOtFZShhsM)
 
 # rewriting compiller and machine to lua
 
