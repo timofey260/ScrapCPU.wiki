@@ -112,60 +112,60 @@ Example: `RAND 13 OUT` return 1-13 to out
 
 ## Trigonometric functions
 
-`ABSI` c/r/v arg1 r arg2 - return math.abs(arg1) to arg2
+`ABSI c/r/v arg1 r arg2` - return math.abs(arg1) to arg2
 
-`ACOS` c/r/v arg1 r arg2 - return math.acos(arg1) to arg2
+`ACOS c/r/v arg1 r arg2` - return math.acos(arg1) to arg2
 
-`ASIN` c/r/v arg1 r arg2 - return math.asin(arg1) to arg2
+`ASIN c/r/v arg1 r arg2` - return math.asin(arg1) to arg2
 
-`ATAN` c/r/v arg1 r arg2 - return math.atan(arg1) to arg2
+`ATAN c/r/v arg1 r arg2` - return math.atan(arg1) to arg2
 
-`ATN2` c/r/v arg1 c/r/v arg2 r arg3 - return math.atan2(arg1, arg2) to arg3
+`ATN2 c/r/v arg1 c/r/v arg2 r arg3` - return math.atan2(arg1, arg2) to arg3
 
-`CEIL` c/r/v arg1 r arg2 - return math.ceil(arg1) to arg2
+`CEIL c/r/v arg1 r arg2` - return math.ceil(arg1) to arg2
 
-`COSI` c/r/v arg1 r arg2 - return math.cos(arg1) to arg2
+`COSI c/r/v arg1 r arg2` - return math.cos(arg1) to arg2
 
-`COSH` c/r/v arg1 r arg2 - return math.cosh(arg1) to arg2
+`COSH c/r/v arg1 r arg2` - return math.cosh(arg1) to arg2
 
-`DEGI` c/r/v arg1 r arg2 - return math.deg(arg1) to arg2
+`DEGI c/r/v arg1 r arg2` - return math.deg(arg1) to arg2
 
-`EXPO` c/r/v arg1 r arg2 - return math.exp(arg1) to arg2
+`EXPO c/r/v arg1 r arg2` - return math.exp(arg1) to arg2
 
-`FLOR` c/r/v arg1 r arg2 - return math.floor(arg1) to arg2
+`FLOR c/r/v arg1 r arg2` - return math.floor(arg1) to arg2
 
-`FMOD` c/r/v arg1 c/r/v arg2 r arg3 - return math.fmod(arg1, arg2) to arg3
+`FMOD c/r/v arg1 c/r/v arg2 r arg3` - return math.fmod(arg1, arg2) to arg3
 
-`FRXP` c/r/v arg1 r arg2 - return math.frexp(arg1) to arg2
+`FRXP c/r/v arg1 r arg2` - return math.frexp(arg1) to arg2
 
-`HUGE` r arg1 - return math.huge to arg1
+`HUGE r arg1` - return math.huge to arg1
 
-`LDXP` c/r/v arg1 c/r/v arg2 r arg3 - return math.ldexp(arg1, arg2) to arg3
+`LDXP c/r/v arg1 c/r/v arg2 r arg3` - return math.ldexp(arg1, arg2) to arg3
 
-`LOGI` c/r/v arg1 r arg2 - return math.log(arg1) to arg2
+`LOGI c/r/v arg1 r arg2` - return math.log(arg1) to arg2
 
-`LG10` c/r/v arg1 r arg2 - return math.log10(arg1) to arg2
+`LG10 c/r/v arg1 r arg2` - return math.log10(arg1) to arg2
 
-`MAXI` c/r/v arg1 c/r/v arg2 r arg3 - return math.max(arg1, arg2) to arg3
+`MAXI c/r/v arg1 c/r/v arg2 r arg3` - return math.max(arg1, arg2) to arg3
 
-`MINI` c/r/v arg1 c/r/v arg2 r arg3 - return math.min(arg1, arg2) to arg3
+`MINI c/r/v arg1 c/r/v arg2 r arg3` - return math.min(arg1, arg2) to arg3
 
-`MODF` c/r/v arg1 r arg2 - return math.modf(arg1) to arg2
+`MODF c/r/v arg1 r arg2` - return math.modf(arg1) to arg2
 
-`PIII` r arg1 - return math.pi to arg1
+`PIII r arg1` - return math.pi to arg1
 
-`POWI` c/r/v arg1 c/r/v arg2 r arg3 - return math.pow(arg1, arg2) to arg3
+`POWI c/r/v arg1 c/r/v arg2 r arg3` - return math.pow(arg1, arg2) to arg3
 
-`RADI` c/r/v arg1 r arg2 - return math.rad(arg1) to arg2
+`RADI c/r/v arg1 r arg2` - return math.rad(arg1) to arg2
 
-`SINI` c/r/v arg1 r arg2 - return math.sin(arg1) to arg2
+`SINI c/r/v arg1 r arg2` - return math.sin(arg1) to arg2
 
-`SINH` c/r/v arg1 r arg2 - return math.sinh(arg1) to arg2
+`SINH c/r/v arg1 r arg2` - return math.sinh(arg1) to arg2
 
-`SQRT` c/r/v arg1 r arg2 - return math.sqrt(arg1) to arg2
+`SQRT c/r/v arg1 r arg2` - return math.sqrt(arg1) to arg2
 
-`TANI` c/r/v arg1 r arg2 - return math.tan(arg1) to arg2
+`TANI c/r/v arg1 r arg2` - return math.tan(arg1) to arg2
 
-`TANH` c/r/v arg1 r arg2 - return math.tanh(arg1) to arg2
+`TANH c/r/v arg1 r arg2` - return math.tanh(arg1) to arg2
 
-`ROND` c/r/v arg1 r arg2 - return math.round(arg1) to arg2
+`ROND c/r/v arg1 r arg2` - return math.round(arg1) to arg2
