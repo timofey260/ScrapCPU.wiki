@@ -110,7 +110,7 @@ Example: `RAND 200 OUT` return 1-200 to out
 
 Example: `RAND 13 OUT` return 1-13 to out
 
-## Trigonometry
+## Trigonometric functions
 
 ABSI c/r/v arg1 r arg2 - return math.abs(arg1) to arg2
 
