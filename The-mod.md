@@ -1,6 +1,3 @@
-all scripts stored in:
-"...\Steam\SteamApps\workshop\content\387990\2807051228\scriptfile.json"
-
 # some videos
 
 [making elevator](https://www.youtube.com/watch?v=YKzOVqFdccA)
