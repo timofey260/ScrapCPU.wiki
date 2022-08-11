@@ -35,7 +35,7 @@ you can connect input to your cpu and use it as register
 
 like this:
 
-```json
+```
 COPY INP1 REG1 copy from first input to register1
 COPY INP2 REG3 copy from second input to register3
 ```
@@ -44,7 +44,7 @@ COPY INP2 REG3 copy from second input to register3
 
 also you can use PUSH and POPI commands
 
-```json
+```
 PUSH 1 INP1 push input to stack
 PUSH 1 REG2 ush reg2 to stack
 POPI 2 REG2 get reg2 from stack to reg2
