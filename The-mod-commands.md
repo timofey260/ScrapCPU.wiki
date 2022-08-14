@@ -60,6 +60,8 @@ preffix **_** used for optional value
 
 `SLEP r/v arg1` - sleep arg1 time in seconds
 
+`SKIP r/v arg1` - skips arg1 ticks
+
 `COMM` - comment, does nothing
 
 ### stack
