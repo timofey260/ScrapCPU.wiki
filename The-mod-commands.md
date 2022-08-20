@@ -64,6 +64,8 @@ preffix **_** used for optional value
 
 `COMM` - comment, does nothing
 
+`PRNT r/v/c arg1` - prints number to log
+
 ### stack
 
 `PUSH r/v/c arg1 r/v/c arg2` - insert arg2 number to stack at index arg1
