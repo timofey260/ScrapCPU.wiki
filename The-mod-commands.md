@@ -66,6 +66,12 @@ preffix **_** used for optional value
 
 `PRNT r/v/c arg1` - prints number to log
 
+#### RSET and RGET
+
+`RSET r/v/c arg1 r/v/c arg2` - set register from register or number arg1 to arg2 value
+
+`RGET r/v/c arg1 r arg2` - returns register from register or number arg1 to arg2
+
 ### stack
 
 `PUSH r/v/c arg1 r/v/c arg2` - insert arg2 number to stack at index arg1
