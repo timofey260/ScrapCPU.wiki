@@ -181,3 +181,48 @@ BIND SOME_REG REG1
 COMM COPY 10 TO REG1
 COPY 10 SOME_REG
 ```
+
+### RSET and RGET
+
+what if we want to get value from value selected register?
+
+we can make a selector, what contains a lot of tests
+```
+...
+TEST NUM != 1 +1
+COPY REG1 RAX
+TEST NUM != 2 +1
+COPY REG2 RAX
+TEST NUM != 3 +1
+COPY REG3 RAX
+TEST NUM != 4 +1
+COPY REG4 RAX
+TEST NUM != 5 +1
+COPY REG5 RAX
+TEST NUM != 6 +1
+COPY REG6 RAX
+TEST NUM != 7 +1
+COPY REG7 RAX
+TEST NUM != 8 +1
+COPY REG8 RAX
+TEST NUM != 9 +1
+COPY REG9 RAX
+...
+```
+but in version 2.3 or higher, we have better solutions, like RSET and RGET
+
+`RSET r/v/c arg1 r/v/c arg2` - set register from register or number arg1 to arg2 value
+
+`RGET r/v/c arg1 r arg2` - returns register from register or number arg1 to arg2
+
+and now we can turn this code into this:
+```
+RGET NUM RAX
+COMM GET REGISTER FROM REGISTER NUM TO RAX
+```
+
+also we can change set function:
+```
+RSET RAX NUM
+COMM COPY RAX TO REGISTER IN REGISTER NUM
+```
